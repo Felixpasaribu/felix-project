@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catalog</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 24px 16px;
+            background-color: #ffffff;
+            color: #212529;
+        }
+
+        .halaman {
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            width: 260px;
+            max-width: 100%;
+            display: block;
+            margin-bottom: 24px;
+        }
+
+
+        #keyword {
+            width: 100%;
+            padding: 10px 16px;
+            font-size: 1.15rem;
+            border: 1px solid #ced4da;
+            border-radius: 6px;
+            outline: none;
+        }
+
+        #keyword:focus {
+            border-color: #86b7fe;
+        }
+
+
+        .filter.label {
+            margin-top: 14px;
+            margin-bottom: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+            font-size: 0.95rem;
+        }
+
+        .filter-item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            cursor: pointer;
+        }
+
+        #year {
+            width: 130px;
+            padding: 4px 8px;
+            font-size: 0.95rem;
+            border: 1px solid #6c757d;
+            border-radius: 4px;
+        }
+
+        .tabel-catalog {
+            width: calc(100% + 40px);
+            margin-left: -20px;
+            border: none;
+            border-collapse: separate;
+            border-spacing: 20px 18px;
+            table-layout: fixed;
+        }
+
+        .tabel-catalog td.book {
+            border: 1px solid #dee2e6;
+            border-radius: 6px;
+            padding: 20px 16px;
+            text-align: center;
+            vertical-align: middle;
+            background-color: #ffffff;
+        }
+
+        .tabel-catalog td.empty {
+            border: none;
+            background: transparent;
+        }
+
+        /* Teks di Card */
+        .title {
+            font-size: 1.15rem;
+            font-weight: 600;
+            margin: 0 0 8px 0;
+            color: #212529;
+        }
+
+        .author {
+            font-size: 0.95rem;
+            margin: 0 0 12px 0;
+            color: #212529;
+        }
+
+        .publisher {
+            font-size: 0.9rem;
+            margin: 0;
+            color: #6c757d;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="halaman">
+        <img src="catalog.png" alt="Catalog Logo" class="logo">
+
+        <input type="text" placeholder="Search" id="keyword" name="search">
+
+        <div class="filter.label">
+            <label class="filter-item" for="filter_title">
+                <input type="radio" name="filter" value="title" id="filter_title" checked>
+                Title
+            </label>
+            <label class="filter-item" for="filter_author">
+                <input type="radio" name="filter" value="author" id="filter_author">
+                Author
+            </label>
+            <label class="filter-item" for="filter_publisher">
+                <input type="radio" name="filter" value="publisher" id="filter_publisher">
+                Publisher
+            </label>
+            <label class="filter-item" for="filter_title_year">
+                <input type="radio" name="filter" value="title_year" id="filter_title_year">
+                Title and Year =
+            </label>
+            <input type="text" id="year">
+        </div>
+
+        <table class="tabel-catalog">
+            <tr>
+                <td class="book">
+                    <h5 class="title">Classical Mythology</h5>
+                    <p class="author">Mark P. O. Morford</p>
+                    <p class="publisher">Oxford University Press <small class="year">2002</small></p>
+                </td>
+                <td class="book">
+                    <h5 class="title">Rules of the Wild</h5>
+                    <p class="author">Francesca Marciano</p>
+                    <p class="publisher">Random House Inc <small class="year">1998</small></p>
+                </td>
+                <td class="book">
+                    <h5 class="title">Clara Callan</h5>
+                    <p class="author">Richard Bruce Wright</p>
+                    <p class="publisher">HarperFlamingo Canada <small class="year">2001</small></p>
+                </td>
+            </tr>
+            <tr>
+                <td class="book">
+                    <h5 class="title">Wild Animus</h5>
+                    <p class="author">Rich Shapero</p>
+                    <p class="publisher">Too Far <small class="year">2004</small></p>
+                </td>
+                <td class="book">
+                    <h5 class="title">Tage der Unschuld</h5>
+                    <p class="author">Richard North Patterson</p>
+                    <p class="publisher">Goldmann <small class="year">2000</small></p>
+                </td>
+                <td class="book">
+                    <h5 class="title">The Hellfire Club</h5>
+                    <p class="author">Peter Straub</p>
+                    <p class="publisher">Random House Inc <small class="year">1996</small></p>
+                </td>
+            </tr>
+            <tr>
+                <td class="book">
+                    <h5 class="title">The Night Listener</h5>
+                    <p class="author">Armistead Maupin</p>
+                    <p class="publisher">HarperCollins Publishers <small class="year">2000</small></p>
+                </td>
+                <td class="book">
+                    <h5 class="title">Night Tales</h5>
+                    <p class="author">Nora Roberts</p>
+                    <p class="publisher">Silhouette <small class="year">2000</small></p>
+                </td>
+                <td class="empty"></td>
+            </tr>
+        </table>
+    </main>
+
+    <script src="M11.js"></script>
+</body>
+
+</html>
